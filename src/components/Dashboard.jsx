@@ -291,6 +291,35 @@ export default function Dashboard({
         </button>
 
         <button
+          type="button"
+          className="button"
+          onClick={() => navigate('/stock-insight')}
+          style={{
+            gridColumn: '2',
+            gridRow: '2',
+            background: 'linear-gradient(135deg, #7c3aed, #6d28d9)',
+            padding: '16px 24px',
+            fontSize: '16px',
+            fontWeight: '600',
+            border: 'none',
+            borderRadius: '8px',
+            cursor: 'pointer',
+            color: '#ffffff',
+            transition: 'all 0.2s ease',
+          }}
+          onMouseOver={(e) => {
+            e.currentTarget.style.background = 'linear-gradient(135deg, #6d28d9, #5b21b6)'
+            e.currentTarget.style.transform = 'translateY(-2px)'
+          }}
+          onMouseOut={(e) => {
+            e.currentTarget.style.background = 'linear-gradient(135deg, #7c3aed, #6d28d9)'
+            e.currentTarget.style.transform = 'translateY(0)'
+          }}
+        >
+          Stock Insight
+        </button>
+
+        <button
           className="button"
           onClick={onNavigateToSellOrder}
           style={{

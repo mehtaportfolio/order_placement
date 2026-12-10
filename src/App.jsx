@@ -11,6 +11,7 @@ import SettingsModal from './components/SettingsModal'
 import { useBiometricAuth } from './hooks/useBiometricAuth.js'
 import AddStockPage from './pages/AddStockPage.jsx'
 import StockDetailsPage from './pages/StockDetailsPage.jsx'
+import StockInsightPage from './pages/StockInsightPage.jsx'
 
 function App() {
   const location = useLocation()
@@ -322,6 +323,7 @@ function App() {
           <Routes>
             <Route path="/add-stock" element={<AddStockPage setStatus={setStatus} />} />
             <Route path="/stock-details" element={<StockDetailsPage backendBase={backendBase} />} />
+            <Route path="/stock-insight" element={<StockInsightPage backendBase={backendBase} />} />
             <Route
               path="/buy-order"
               element={
