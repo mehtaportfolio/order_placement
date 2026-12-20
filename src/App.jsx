@@ -174,14 +174,9 @@ function App() {
         throw new Error(data?.message || 'Failed to sync broker history')
       }
 
-      const summary = data?.summary || {}
-      const inserted = summary.inserted ?? 0
-      const updated = summary.updated ?? 0
-      const skipped = summary.skipped ?? 0
-
       setStatus({
         type: 'success',
-        message: `Broker history synced (${inserted} inserted, ${updated} updated, ${skipped} skipped)`,
+        message: data?.message || 'Broker history sync started',
       })
     } catch (error) {
       console.error('Broker history sync error:', error)
